@@ -310,7 +310,6 @@ The configured quality gate checks Ruff, formatting, Pyright and pytest coverage
 ```bash
 python scripts/check.py
 ```
-
 Install the gate dependencies listed in [.github/workflows/ci.yml](.github/workflows/ci.yml) in your development environment.
 
 At the latest save, **86 focused decision/report tests passed**. The broader quality-gate attempt reported formatting/type-check issues and test failures before it was stopped. A complete passing CI result for that save has not been established. Historical test counts and statement coverage do not establish vulnerability-detection accuracy or model reliability.
